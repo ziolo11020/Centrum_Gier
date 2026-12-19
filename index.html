@@ -1,0 +1,135 @@
+```html
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centrum Gier</title>
+    <!-- Load Google Font "Inter" -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #09090b;
+            background-image: 
+                radial-gradient(circle at 15% 50%, rgba(139, 92, 246, 0.12), transparent 35%),
+                radial-gradient(circle at 85% 30%, rgba(56, 189, 248, 0.12), transparent 35%);
+            background-attachment: fixed;
+            color: #f4f4f5;
+        }
+
+        /* Custom subtle grid background overlay */
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        }
+
+        /* Glowing card hover effects */
+        .game-card-purple:hover {
+            box-shadow: 0 0 35px -5px rgba(168, 85, 247, 0.35), 0 0 15px -5px rgba(236, 72, 153, 0.25);
+            border-color: rgba(168, 85, 247, 0.6);
+        }
+
+        .game-card-cyan:hover {
+            box-shadow: 0 0 35px -5px rgba(56, 189, 248, 0.35), 0 0 15px -5px rgba(16, 185, 129, 0.25);
+            border-color: rgba(56, 189, 248, 0.6);
+        }
+    </style>
+</head>
+<body class="min-h-screen w-full flex flex-col items-center justify-center bg-grid p-4 sm:p-8 antialiased selection:bg-purple-500/30 selection:text-purple-200">
+
+    <!-- Main Container -->
+    <main class="w-full max-w-4xl mx-auto flex flex-col items-center">
+        
+        <!-- Header Section -->
+        <header class="text-center mb-10 sm:mb-14">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-900/80 border border-zinc-800 text-xs font-medium text-zinc-400 mb-4 backdrop-blur-sm">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                Hub Online
+            </div>
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight bg-gradient-to-r from-white via-zinc-200 to-zinc-400 bg-clip-text text-transparent mb-3">
+                Centrum Gier
+            </h1>
+            <p class="text-base sm:text-lg text-zinc-400 max-w-md mx-auto">
+                Wybierz grę, w którą chcesz zagrać
+            </p>
+        </header>
+
+        <!-- Game Cards Grid -->
+        <section class="w-full grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+            
+            <!-- Card 1: Male / Female -->
+            <a href="https://ziolo11020.github.io/MaleFemale/" 
+               class="game-card-purple group relative flex flex-col justify-between p-7 sm:p-8 rounded-2xl bg-zinc-900/70 border border-zinc-800/80 backdrop-blur-md transition-all duration-300 ease-out hover:-translate-y-1.5 overflow-hidden">
+                <!-- Subtle top gradient glow -->
+                <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-purple-500/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                
+                <div>
+                    <!-- Icon Container -->
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-purple-500/20 to-pink-500/20 border border-purple-500/20 flex items-center justify-center text-3xl mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <span role="img" aria-label="Symbole płci">♂️♀️</span>
+                    </div>
+                    
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white mb-2 group-hover:text-purple-300 transition-colors duration-300">
+                        Male / Female
+                    </h2>
+                    <p class="text-sm sm:text-base text-zinc-400 mb-8">
+                        Przejdź bezpośrednio do gry i sprawdź swoje wyniki.
+                    </p>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-purple-600 to-pink-600 text-white font-semibold text-center shadow-lg shadow-purple-900/30 flex items-center justify-center gap-2 group-hover:from-purple-500 group-hover:to-pink-500 transition-all duration-300">
+                    <span>Zagraj</span>
+                    <svg class="w-5 h-5 transform group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                    </svg>
+                </div>
+            </a>
+
+            <!-- Card 2: Do Not Say YY -->
+            <a href="https://ziolo11020.github.io/Do_not_say_YY/" 
+               class="game-card-cyan group relative flex flex-col justify-between p-7 sm:p-8 rounded-2xl bg-zinc-900/70 border border-zinc-800/80 backdrop-blur-md transition-all duration-300 ease-out hover:-translate-y-1.5 overflow-hidden">
+                <!-- Subtle top gradient glow -->
+                <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-sky-500/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                
+                <div>
+                    <!-- Icon Container -->
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-sky-500/20 to-emerald-500/20 border border-sky-500/20 flex items-center justify-center text-3xl mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <span role="img" aria-label="Cisza">🤫</span>
+                    </div>
+                    
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white mb-2 group-hover:text-sky-300 transition-colors duration-300">
+                        Do Not Say YY
+                    </h2>
+                    <p class="text-sm sm:text-base text-zinc-400 mb-8">
+                        Podejmij wyzwanie i uważaj na to, co mówisz!
+                    </p>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-sky-600 to-emerald-600 text-white font-semibold text-center shadow-lg shadow-sky-900/30 flex items-center justify-center gap-2 group-hover:from-sky-500 group-hover:to-emerald-500 transition-all duration-300">
+                    <span>Zagraj</span>
+                    <svg class="w-5 h-5 transform group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                    </svg>
+                </div>
+            </a>
+
+        </section>
+
+        <!-- Minimal Footer -->
+        <footer class="mt-12 sm:mt-16 text-center text-xs sm:text-sm text-zinc-500">
+            <p>&copy; 2026 Centrum Gier &bull; Zbudowane dla GitHub Pages</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
+```
